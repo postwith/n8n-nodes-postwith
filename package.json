@@ -1,0 +1,66 @@
+{
+  "name": "n8n-nodes-postwith",
+  "version": "0.1.0",
+  "description": "Post and schedule to Instagram, Facebook, Threads, TikTok, YouTube, Pinterest and LinkedIn from n8n with Postwith.",
+  "keywords": [
+    "n8n-community-node-package",
+    "postwith",
+    "social media",
+    "scheduler",
+    "instagram",
+    "facebook",
+    "threads",
+    "tiktok",
+    "youtube",
+    "pinterest",
+    "linkedin"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/postwith/n8n-nodes-postwith#readme",
+  "author": {
+    "name": "Artifika LLC",
+    "email": "hello@postwith.app",
+    "url": "https://postwith.app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/postwith/n8n-nodes-postwith.git"
+  },
+  "bugs": {
+    "url": "https://github.com/postwith/n8n-nodes-postwith/issues",
+    "email": "hello@postwith.app"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "test": "n8n-node build && node --test test/*.test.mjs",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/PostwithApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Postwith/Postwith.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "*",
+    "eslint": "9.39.4",
+    "prettier": "3.8.3",
+    "release-it": "20.2.0",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
